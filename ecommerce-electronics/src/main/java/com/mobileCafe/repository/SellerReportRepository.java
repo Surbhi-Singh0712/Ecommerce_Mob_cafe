@@ -1,0 +1,9 @@
+package com.mobileCafe.repository;
+
+import com.mobileCafe.model.SellerReport;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface SellerReportRepository extends JpaRepository<SellerReport,Long> {
+        SellerReport findBySellerId(Long sellerId);
+
+}
